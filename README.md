@@ -67,8 +67,8 @@ Use the following pre-seeded demo account on the Login page (or click **Auto-Fil
 
 ## Links
 
-- **GitHub Repository:** https://github.com/ronitgandhi215/sure-financial-creditboost-demo
-- **Live Demo (GitHub Pages):** https://ronitgandhi215.github.io/sure-financial-creditboost-demo/
+- **GitHub Repository:** [https://github.com/ronitgandhi215/sure-financial-creditboost-demo](https://github.com/ronitgandhi215/sure-financial-creditboost-demo)
+- **Live Demo (GitHub Pages):** [https://ronitgandhi215.github.io/sure-financial-creditboost-demo/](https://creditboost-surefinancial.netlify.app/)
 
 ---
 
