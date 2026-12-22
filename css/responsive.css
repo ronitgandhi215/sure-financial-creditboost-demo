@@ -1,0 +1,137 @@
+/* ==========================================================================
+   CreditBoost - Responsive Breakpoints (responsive.css)
+   ========================================================================== */
+
+@media (max-width: 1080px) {
+  .hero-grid,
+  .benefits-grid,
+  .dashboard-top-grid,
+  .dashboard-main-grid,
+  .progress-charts-grid,
+  .profile-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .steps-grid,
+  .quick-links-grid,
+  .progress-summary-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .auth-page {
+    grid-template-columns: 1fr;
+  }
+
+  .auth-brand-panel {
+    display: none;
+  }
+
+  .auth-mobile-logo {
+    display: flex;
+    justify-content: center;
+  }
+
+  .sidebar {
+    transform: translateX(-100%);
+  }
+
+  .sidebar.open {
+    transform: translateX(0);
+  }
+
+  .sidebar-close-btn {
+    display: block;
+  }
+
+  .main-content {
+    margin-left: 0;
+  }
+
+  .topbar-menu-btn {
+    display: inline-flex;
+  }
+
+  .form-section-grid,
+  .recommendations-grid,
+  .progress-lists-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-links,
+  .nav-actions {
+    display: none;
+  }
+
+  .navbar.mobile-open .nav-links,
+  .navbar.mobile-open .nav-actions {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    left: 0;
+    right: 0;
+    background-color: var(--surface);
+    padding: 16px 24px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .navbar.mobile-open .nav-links {
+    top: 74px;
+    gap: 16px;
+    align-items: flex-start;
+  }
+
+  .navbar.mobile-open .nav-actions {
+    top: 230px;
+    gap: 10px;
+    box-shadow: var(--shadow-md);
+  }
+
+  .mobile-menu-toggle {
+    display: inline-flex;
+  }
+
+  .features-grid,
+  .steps-grid,
+  .kpi-grid,
+  .quick-links-grid,
+  .progress-summary-grid,
+  .benefits-stat-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cta-banner {
+    flex-direction: column;
+    text-align: center;
+    padding: 36px 24px;
+  }
+
+  .page-body {
+    padding: 18px;
+  }
+
+  .topbar {
+    padding: 0 18px;
+  }
+
+  .demo-notice {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .auth-card {
+    padding: 26px 20px;
+  }
+}

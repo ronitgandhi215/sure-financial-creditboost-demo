@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create Account — CreditBoost</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/auth.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div class="auth-page">
+    <!-- Left Brand Panel -->
+    <aside class="auth-brand-panel">
+      <a href="index.html" class="brand-logo">
+        <img src="assets/icons/logo.svg" alt="CreditBoost Logo" />
+        <span>Credit<em>Boost</em></span>
+      </a>
+
+      <div class="auth-brand-content">
+        <span class="badge badge-primary">Get Started Free</span>
+        <h1>Build Stronger Credit Habits Today.</h1>
+        <p>Create your CreditBoost profile to analyze your credit utilization, track EMIs, and get personalized credit improvement steps.</p>
+
+        <div class="auth-highlights">
+          <div class="auth-highlight-item">
+            <i class="fa-solid fa-gauge-high"></i>
+            <span>Interactive CIBIL-style demo score gauge</span>
+          </div>
+          <div class="auth-highlight-item">
+            <i class="fa-solid fa-indian-rupee-sign"></i>
+            <span>Tailored for Indian loans, cards &amp; EMIs</span>
+          </div>
+          <div class="auth-highlight-item">
+            <i class="fa-solid fa-award"></i>
+            <span>Step-by-step recommendations &amp; habit tracker</span>
+          </div>
+        </div>
+      </div>
+
+      <p class="text-secondary" style="font-size: 0.82rem;">
+        &copy; 2026 CreditBoost • Built by <strong>Ronit Gandhi</strong> • SURE Financial
+      </p>
+    </aside>
+
+    <!-- Right Form Panel -->
+    <main class="auth-form-panel">
+      <div class="auth-card">
+        <div class="auth-mobile-logo">
+          <a href="index.html" class="brand-logo">
+            <img src="assets/icons/logo.svg" alt="CreditBoost Logo" />
+            <span>Credit<em>Boost</em></span>
+          </a>
+        </div>
+
+        <div class="auth-card-header">
+          <h2>Create Your Account</h2>
+          <p>Start tracking and improving your credit health in minutes.</p>
+        </div>
+
+        <div id="registerAlert" class="auth-alert" role="alert"></div>
+
+        <form id="registerForm" novalidate>
+          <div class="form-group">
+            <label class="form-label" for="regName">Full Name</label>
+            <input
+              type="text"
+              id="regName"
+              class="form-control"
+              placeholder="e.g. Priya Nair"
+              autocomplete="name"
+              required
+            />
+            <span id="regNameError" class="form-error"></span>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="regEmail">Email Address</label>
+            <input
+              type="email"
+              id="regEmail"
+              class="form-control"
+              placeholder="e.g. priya.nair@example.in"
+              autocomplete="email"
+              required
+            />
+            <span id="regEmailError" class="form-error"></span>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="regPhone">Phone Number</label>
+            <input
+              type="tel"
+              id="regPhone"
+              class="form-control"
+              placeholder="e.g. +91 98765 43210"
+              autocomplete="tel"
+              required
+            />
+            <span id="regPhoneError" class="form-error"></span>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="regPassword">Password</label>
+            <div class="password-wrapper">
+              <input
+                type="password"
+                id="regPassword"
+                class="form-control"
+                placeholder="Minimum 8 characters"
+                autocomplete="new-password"
+                required
+              />
+              <button
+                type="button"
+                class="password-toggle"
+                data-toggle-password="regPassword"
+                aria-label="Toggle password visibility"
+              >
+                <i class="fa-regular fa-eye"></i>
+              </button>
+            </div>
+            <span id="regPasswordError" class="form-error"></span>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="regConfirmPassword">Confirm Password</label>
+            <div class="password-wrapper">
+              <input
+                type="password"
+                id="regConfirmPassword"
+                class="form-control"
+                placeholder="Re-enter your password"
+                autocomplete="new-password"
+                required
+              />
+              <button
+                type="button"
+                class="password-toggle"
+                data-toggle-password="regConfirmPassword"
+                aria-label="Toggle confirm password visibility"
+              >
+                <i class="fa-regular fa-eye"></i>
+              </button>
+            </div>
+            <span id="regConfirmError" class="form-error"></span>
+          </div>
+
+          <div class="form-group">
+            <label class="checkbox-label">
+              <input type="checkbox" id="regTerms" required />
+              <span>I agree to the CreditBoost <a href="#" class="auth-link" onclick="return false;">Terms &amp; Conditions</a> and understand that scores shown are simulated for demonstration.</span>
+            </label>
+            <span id="regTermsError" class="form-error"></span>
+          </div>
+
+          <button type="submit" id="registerSubmitBtn" class="btn btn-primary" style="width: 100%;">
+            Create Account <i class="fa-solid fa-user-plus"></i>
+          </button>
+        </form>
+
+        <div class="auth-footer">
+          Already have an account? <a href="login.html" class="auth-link">Login here</a>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

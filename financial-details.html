@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Financial Profile — CreditBoost</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/dashboard.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div class="app-layout">
+    <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <a href="dashboard.html" class="brand-logo">
+          <img src="assets/icons/logo.svg" alt="CreditBoost Logo" />
+          <span>Credit<em>Boost</em></span>
+        </a>
+        <button class="sidebar-close-btn" id="sidebarCloseBtn" aria-label="Close menu">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <nav class="sidebar-nav" aria-label="Dashboard Navigation">
+        <a href="dashboard.html" class="sidebar-link">
+          <i class="fa-solid fa-table-columns"></i>
+          <span>Dashboard</span>
+        </a>
+        <a href="financial-details.html" class="sidebar-link active">
+          <i class="fa-solid fa-wallet"></i>
+          <span>Financial Profile</span>
+        </a>
+        <a href="recommendations.html" class="sidebar-link">
+          <i class="fa-solid fa-lightbulb"></i>
+          <span>Recommendations</span>
+        </a>
+        <a href="progress.html" class="sidebar-link">
+          <i class="fa-solid fa-chart-line"></i>
+          <span>Progress Tracking</span>
+        </a>
+        <a href="profile.html" class="sidebar-link">
+          <i class="fa-solid fa-user"></i>
+          <span>My Profile</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="sidebar-user-card">
+          <div class="user-avatar" data-user-initials>RG</div>
+          <div class="sidebar-user-info">
+            <strong data-user-name>Ronit Gandhi</strong>
+            <span data-user-email>ronit.gandhi@example.in</span>
+          </div>
+        </div>
+        <button type="button" class="btn btn-ghost logout-btn" data-logout-btn>
+          <i class="fa-solid fa-right-from-bracket"></i>
+          <span>Logout</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="main-content">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="topbar-menu-btn" id="topbarMenuBtn" aria-label="Open menu">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+          <div class="topbar-title">
+            <h1>Financial Profile</h1>
+            <p>Update your income, credit cards, loans, and payment history to recalculate your demo metrics</p>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <span id="liveUtilizationBadge" class="badge badge-teal">Utilization: 24%</span>
+        </div>
+      </header>
+
+      <main class="page-body">
+        <form id="financialForm" novalidate>
+          <div class="form-section-grid">
+            <!-- Personal Financial Information -->
+            <section class="card">
+              <h2 class="form-section-title">
+                <i class="fa-solid fa-briefcase"></i> Personal Financial Information
+              </h2>
+
+              <div class="form-group">
+                <label class="form-label" for="monthlyIncome">Monthly Net Income (₹ INR)</label>
+                <input type="number" id="monthlyIncome" class="form-control" min="0" step="500" required />
+                <span class="form-hint">Your take-home salary or average monthly business income.</span>
+                <span id="monthlyIncomeError" class="form-error"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="employmentType">Employment Type</label>
+                <select id="employmentType" class="form-control" required>
+                  <option value="Salaried">Salaried</option>
+                  <option value="Self-Employed">Self-Employed / Business</option>
+                  <option value="Freelancer">Freelancer / Consultant</option>
+                  <option value="Student">Student</option>
+                </select>
+                <span class="form-hint">Lenders evaluate income stability alongside employment category.</span>
+              </div>
+            </section>
+
+            <!-- Credit Card Information -->
+            <section class="card">
+              <h2 class="form-section-title">
+                <i class="fa-regular fa-credit-card"></i> Credit Card Information
+              </h2>
+
+              <div class="form-group">
+                <label class="form-label" for="totalCreditLimit">Total Credit Limit (₹ INR)</label>
+                <input type="number" id="totalCreditLimit" class="form-control" min="1000" step="1000" required />
+                <span class="form-hint">Combined credit limit across all active credit cards.</span>
+                <span id="totalCreditLimitError" class="form-error"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="currentBalance">Current Outstanding Card Balance (₹ INR)</label>
+                <input type="number" id="currentBalance" class="form-control" min="0" step="500" required />
+                <span class="form-hint">Keep this below 30% of your total limit for healthier utilization.</span>
+                <span id="currentBalanceError" class="form-error"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="activeCreditCards">Number of Active Credit Cards</label>
+                <input type="number" id="activeCreditCards" class="form-control" min="0" max="20" required />
+                <span id="activeCreditCardsError" class="form-error"></span>
+              </div>
+            </section>
+
+            <!-- Loan Information -->
+            <section class="card">
+              <h2 class="form-section-title">
+                <i class="fa-solid fa-landmark"></i> Loan Information
+              </h2>
+
+              <div class="form-group">
+                <label class="form-label" for="loanType">Primary Loan Type</label>
+                <select id="loanType" class="form-control" required>
+                  <option value="None">No Active Loan</option>
+                  <option value="Personal Loan">Personal Loan</option>
+                  <option value="Home Loan">Home Loan</option>
+                  <option value="Auto Loan">Auto / Two-Wheeler Loan</option>
+                  <option value="Education Loan">Education Loan</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="outstandingLoan">Outstanding Loan Amount (₹ INR)</label>
+                <input type="number" id="outstandingLoan" class="form-control" min="0" step="1000" required />
+                <span class="form-hint">Total remaining principal across your active loans.</span>
+                <span id="outstandingLoanError" class="form-error"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="monthlyEmi">Monthly EMI (₹ INR)</label>
+                <input type="number" id="monthlyEmi" class="form-control" min="0" step="500" required />
+                <span class="form-hint">Combined monthly EMI outflow across active loans.</span>
+                <span id="monthlyEmiError" class="form-error"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="loanPaymentStatus">Loan Payment Status</label>
+                <select id="loanPaymentStatus" class="form-control" required>
+                  <option value="Regular (On Time)">Regular (On Time)</option>
+                  <option value="Occasional Delay">Occasional Delay</option>
+                  <option value="Overdue">Overdue</option>
+                </select>
+              </div>
+            </section>
+
+            <!-- Payment History -->
+            <section class="card">
+              <h2 class="form-section-title">
+                <i class="fa-solid fa-clock-rotate-left"></i> Payment History (Last 36 Months)
+              </h2>
+
+              <div class="form-group">
+                <label class="form-label" for="onTimePayments">On-Time Payments Count</label>
+                <input type="number" id="onTimePayments" class="form-control" min="0" max="360" required />
+                <span class="form-hint">Total EMI and credit card bills paid on or before the due date.</span>
+                <span id="onTimePaymentsError" class="form-error"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="latePayments">Late Payments (1–30 Days Past Due)</label>
+                <input type="number" id="latePayments" class="form-control" min="0" max="100" required />
+                <span class="form-hint">Payments cleared after the due date but within 30 days.</span>
+                <span id="latePaymentsError" class="form-error"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="missedPayments">Missed Payments (30+ Days / Default)</label>
+                <input type="number" id="missedPayments" class="form-control" min="0" max="100" required />
+                <span class="form-hint">Missed billing cycles have a significant negative impact on creditworthiness.</span>
+                <span id="missedPaymentsError" class="form-error"></span>
+              </div>
+            </section>
+          </div>
+
+          <div class="card">
+            <div class="form-actions-bar">
+              <button type="button" id="resetFinancialBtn" class="btn btn-outline">
+                <i class="fa-solid fa-rotate-left"></i> Reset to Sample Data
+              </button>
+              <button type="submit" id="saveFinancialBtn" class="btn btn-primary">
+                <i class="fa-solid fa-floppy-disk"></i> Save Information
+              </button>
+            </div>
+          </div>
+        </form>
+      </main>
+
+      <footer class="app-footer">
+        <span>&copy; 2026 CreditBoost • Built by <strong>Ronit Gandhi</strong></span>
+        <span>SURE Financial Assignment • Simulated Demo Data</span>
+      </footer>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/financial.js"></script>
+</body>
+</html>

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Profile — CreditBoost</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/dashboard.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div class="app-layout">
+    <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <a href="dashboard.html" class="brand-logo">
+          <img src="assets/icons/logo.svg" alt="CreditBoost Logo" />
+          <span>Credit<em>Boost</em></span>
+        </a>
+        <button class="sidebar-close-btn" id="sidebarCloseBtn" aria-label="Close menu">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <nav class="sidebar-nav" aria-label="Dashboard Navigation">
+        <a href="dashboard.html" class="sidebar-link">
+          <i class="fa-solid fa-table-columns"></i>
+          <span>Dashboard</span>
+        </a>
+        <a href="financial-details.html" class="sidebar-link">
+          <i class="fa-solid fa-wallet"></i>
+          <span>Financial Profile</span>
+        </a>
+        <a href="recommendations.html" class="sidebar-link">
+          <i class="fa-solid fa-lightbulb"></i>
+          <span>Recommendations</span>
+        </a>
+        <a href="progress.html" class="sidebar-link">
+          <i class="fa-solid fa-chart-line"></i>
+          <span>Progress Tracking</span>
+        </a>
+        <a href="profile.html" class="sidebar-link active">
+          <i class="fa-solid fa-user"></i>
+          <span>My Profile</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="sidebar-user-card">
+          <div class="user-avatar" data-user-initials>RG</div>
+          <div class="sidebar-user-info">
+            <strong data-user-name>Ronit Gandhi</strong>
+            <span data-user-email>ronit.gandhi@example.in</span>
+          </div>
+        </div>
+        <button type="button" class="btn btn-ghost logout-btn" data-logout-btn>
+          <i class="fa-solid fa-right-from-bracket"></i>
+          <span>Logout</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="main-content">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="topbar-menu-btn" id="topbarMenuBtn" aria-label="Open menu">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+          <div class="topbar-title">
+            <h1>My Profile</h1>
+            <p>Manage your personal information and employment details</p>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <button type="button" class="btn btn-danger-outline btn-sm" data-logout-btn>
+            <i class="fa-solid fa-right-from-bracket"></i> Logout
+          </button>
+        </div>
+      </header>
+
+      <main class="page-body">
+        <div class="profile-grid">
+          <!-- Left Summary Card -->
+          <section class="card profile-summary-card">
+            <div class="user-avatar lg" data-user-initials>RG</div>
+            <div>
+              <h2 id="profileDisplayName" style="font-size: 1.3rem;">Ronit Gandhi</h2>
+              <p id="profileDisplayEmail" class="text-secondary" style="font-size: 0.9rem;">ronit.gandhi@example.in</p>
+            </div>
+            <span id="profileEmploymentBadge" class="badge badge-primary">Salaried</span>
+
+            <div class="profile-meta-list">
+              <div class="profile-meta-row">
+                <span>Phone</span>
+                <strong id="profileDisplayPhone">+91 98765 43210</strong>
+              </div>
+              <div class="profile-meta-row">
+                <span>Employer / Org</span>
+                <strong id="profileDisplayCompany">SURE Financial</strong>
+              </div>
+              <div class="profile-meta-row">
+                <span>City</span>
+                <strong id="profileDisplayCity">Bengaluru, Karnataka</strong>
+              </div>
+            </div>
+          </section>
+
+          <!-- Right Edit Profile Form -->
+          <section class="card">
+            <div class="card-header">
+              <h2 class="card-title">Account &amp; Employment Information</h2>
+              <button type="button" id="editProfileBtn" class="btn btn-outline btn-sm">
+                <i class="fa-solid fa-pen"></i> Edit Profile
+              </button>
+            </div>
+
+            <form id="profileForm" novalidate>
+              <div class="form-group">
+                <label class="form-label" for="profileName">Full Name</label>
+                <input type="text" id="profileName" class="form-control" disabled required />
+                <span id="profileNameError" class="form-error"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="profileEmail">Email Address</label>
+                <input type="email" id="profileEmail" class="form-control" disabled required />
+                <span id="profileEmailError" class="form-error"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="profilePhone">Phone Number</label>
+                <input type="tel" id="profilePhone" class="form-control" disabled required />
+                <span id="profilePhoneError" class="form-error"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="profileEmployment">Employment Type</label>
+                <select id="profileEmployment" class="form-control" disabled>
+                  <option value="Salaried">Salaried</option>
+                  <option value="Self-Employed">Self-Employed / Business</option>
+                  <option value="Freelancer">Freelancer / Consultant</option>
+                  <option value="Student">Student</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="profileCompany">Company / Organization</label>
+                <input type="text" id="profileCompany" class="form-control" disabled />
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="profileCity">City</label>
+                <input type="text" id="profileCity" class="form-control" disabled />
+              </div>
+
+              <div id="profileSaveActions" class="form-actions-bar" style="display: none;">
+                <button type="button" id="cancelProfileBtn" class="btn btn-outline">Cancel</button>
+                <button type="submit" id="saveProfileBtn" class="btn btn-primary">
+                  <i class="fa-solid fa-check"></i> Save Changes
+                </button>
+              </div>
+            </form>
+          </section>
+        </div>
+      </main>
+
+      <footer class="app-footer">
+        <span>&copy; 2026 CreditBoost • Built by <strong>Ronit Gandhi</strong></span>
+        <span>SURE Financial Assignment • Simulated Demo Data</span>
+      </footer>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/profile.js"></script>
+</body>
+</html>

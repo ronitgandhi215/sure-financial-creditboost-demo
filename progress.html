@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Progress Tracking — CreditBoost</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/dashboard.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div class="app-layout">
+    <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <a href="dashboard.html" class="brand-logo">
+          <img src="assets/icons/logo.svg" alt="CreditBoost Logo" />
+          <span>Credit<em>Boost</em></span>
+        </a>
+        <button class="sidebar-close-btn" id="sidebarCloseBtn" aria-label="Close menu">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <nav class="sidebar-nav" aria-label="Dashboard Navigation">
+        <a href="dashboard.html" class="sidebar-link">
+          <i class="fa-solid fa-table-columns"></i>
+          <span>Dashboard</span>
+        </a>
+        <a href="financial-details.html" class="sidebar-link">
+          <i class="fa-solid fa-wallet"></i>
+          <span>Financial Profile</span>
+        </a>
+        <a href="recommendations.html" class="sidebar-link">
+          <i class="fa-solid fa-lightbulb"></i>
+          <span>Recommendations</span>
+        </a>
+        <a href="progress.html" class="sidebar-link active">
+          <i class="fa-solid fa-chart-line"></i>
+          <span>Progress Tracking</span>
+        </a>
+        <a href="profile.html" class="sidebar-link">
+          <i class="fa-solid fa-user"></i>
+          <span>My Profile</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="sidebar-user-card">
+          <div class="user-avatar" data-user-initials>RG</div>
+          <div class="sidebar-user-info">
+            <strong data-user-name>Ronit Gandhi</strong>
+            <span data-user-email>ronit.gandhi@example.in</span>
+          </div>
+        </div>
+        <button type="button" class="btn btn-ghost logout-btn" data-logout-btn>
+          <i class="fa-solid fa-right-from-bracket"></i>
+          <span>Logout</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="main-content">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="topbar-menu-btn" id="topbarMenuBtn" aria-label="Open menu">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+          <div class="topbar-title">
+            <h1>Progress Tracking</h1>
+            <p>Monitor your 6-month demo score trend, completed actions, and financial habits</p>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <a href="recommendations.html" class="btn btn-primary btn-sm">
+            <i class="fa-solid fa-list-check"></i> View Action Plan
+          </a>
+        </div>
+      </header>
+
+      <main class="page-body">
+        <!-- Progress Summary KPIs -->
+        <section class="progress-summary-grid" aria-label="Progress Summary">
+          <article class="card kpi-card">
+            <div class="kpi-header">
+              <span class="kpi-label">6-Month Demo Gain</span>
+              <div class="kpi-icon teal"><i class="fa-solid fa-arrow-trend-up"></i></div>
+            </div>
+            <div id="progScoreGain" class="kpi-value">+48 pts</div>
+            <div class="kpi-sub">Simulated trend since Jul</div>
+          </article>
+
+          <article class="card kpi-card">
+            <div class="kpi-header">
+              <span class="kpi-label">Completed Actions</span>
+              <div class="kpi-icon blue"><i class="fa-solid fa-circle-check"></i></div>
+            </div>
+            <div id="progCompletedCount" class="kpi-value">2</div>
+            <div class="kpi-sub">Recommendations completed</div>
+          </article>
+
+          <article class="card kpi-card">
+            <div class="kpi-header">
+              <span class="kpi-label">Pending Actions</span>
+              <div class="kpi-icon amber"><i class="fa-solid fa-hourglass-half"></i></div>
+            </div>
+            <div id="progPendingCount" class="kpi-value">4</div>
+            <div class="kpi-sub">Remaining in action plan</div>
+          </article>
+
+          <article class="card kpi-card">
+            <div class="kpi-header">
+              <span class="kpi-label">Monthly Habit Score</span>
+              <div class="kpi-icon teal"><i class="fa-solid fa-fire"></i></div>
+            </div>
+            <div id="progHabitScore" class="kpi-value">3 / 5</div>
+            <div class="kpi-sub">Healthy habits checked</div>
+          </article>
+        </section>
+
+        <!-- Charts -->
+        <div class="progress-charts-grid">
+          <section class="card">
+            <div class="card-header">
+              <div>
+                <h2 class="card-title">Credit Score History (Demo)</h2>
+                <p class="text-secondary" style="font-size: 0.82rem;">Monthly simulated progression</p>
+              </div>
+              <span class="badge badge-primary">6 Months</span>
+            </div>
+            <div class="chart-container">
+              <canvas id="progressLineChart"></canvas>
+            </div>
+          </section>
+
+          <section class="card">
+            <div class="card-header">
+              <div>
+                <h2 class="card-title">Monthly Improvement Overview</h2>
+                <p class="text-secondary" style="font-size: 0.82rem;">Month-over-month point changes</p>
+              </div>
+              <span class="badge badge-teal">Delta</span>
+            </div>
+            <div class="chart-container">
+              <canvas id="progressBarChart"></canvas>
+            </div>
+          </section>
+        </div>
+
+        <!-- Lists: Completed/Pending Recommendations + Habit Tracking -->
+        <div class="progress-lists-grid">
+          <section class="card">
+            <div class="card-header">
+              <h2 class="card-title">Recommendations Status</h2>
+              <span id="recStatusBadge" class="badge badge-muted">Summary</span>
+            </div>
+
+            <h3 style="font-size: 0.9rem; color: var(--secondary); margin-bottom: 10px;">
+              <i class="fa-solid fa-circle-check"></i> Completed Recommendations
+            </h3>
+            <ul id="completedRecList" class="activity-list" style="margin-bottom: 20px;"></ul>
+
+            <h3 style="font-size: 0.9rem; color: var(--warning); margin-bottom: 10px;">
+              <i class="fa-regular fa-clock"></i> Pending Recommendations
+            </h3>
+            <ul id="pendingRecList" class="activity-list"></ul>
+          </section>
+
+          <section class="card">
+            <div class="card-header">
+              <div>
+                <h2 class="card-title">Financial Habit Tracking</h2>
+                <p class="text-secondary" style="font-size: 0.82rem;">Check off your healthy credit habits for this month</p>
+              </div>
+            </div>
+            <div id="habitTrackerList" class="habit-list"></div>
+          </section>
+        </div>
+      </main>
+
+      <footer class="app-footer">
+        <span>&copy; 2026 CreditBoost • Built by <strong>Ronit Gandhi</strong></span>
+        <span>SURE Financial Assignment • Simulated Demo Data</span>
+      </footer>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/progress.js"></script>
+</body>
+</html>

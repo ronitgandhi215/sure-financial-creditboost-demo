@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Recommendations — CreditBoost</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/dashboard.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div class="app-layout">
+    <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <a href="dashboard.html" class="brand-logo">
+          <img src="assets/icons/logo.svg" alt="CreditBoost Logo" />
+          <span>Credit<em>Boost</em></span>
+        </a>
+        <button class="sidebar-close-btn" id="sidebarCloseBtn" aria-label="Close menu">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <nav class="sidebar-nav" aria-label="Dashboard Navigation">
+        <a href="dashboard.html" class="sidebar-link">
+          <i class="fa-solid fa-table-columns"></i>
+          <span>Dashboard</span>
+        </a>
+        <a href="financial-details.html" class="sidebar-link">
+          <i class="fa-solid fa-wallet"></i>
+          <span>Financial Profile</span>
+        </a>
+        <a href="recommendations.html" class="sidebar-link active">
+          <i class="fa-solid fa-lightbulb"></i>
+          <span>Recommendations</span>
+        </a>
+        <a href="progress.html" class="sidebar-link">
+          <i class="fa-solid fa-chart-line"></i>
+          <span>Progress Tracking</span>
+        </a>
+        <a href="profile.html" class="sidebar-link">
+          <i class="fa-solid fa-user"></i>
+          <span>My Profile</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="sidebar-user-card">
+          <div class="user-avatar" data-user-initials>RG</div>
+          <div class="sidebar-user-info">
+            <strong data-user-name>Ronit Gandhi</strong>
+            <span data-user-email>ronit.gandhi@example.in</span>
+          </div>
+        </div>
+        <button type="button" class="btn btn-ghost logout-btn" data-logout-btn>
+          <i class="fa-solid fa-right-from-bracket"></i>
+          <span>Logout</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="main-content">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="topbar-menu-btn" id="topbarMenuBtn" aria-label="Open menu">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+          <div class="topbar-title">
+            <h1>Personalized Recommendations</h1>
+            <p>Practical actions tailored to your credit profile. No specific score increase is guaranteed.</p>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <span id="recProgressBadge" class="badge badge-teal">0 of 6 Completed</span>
+        </div>
+      </header>
+
+      <main class="page-body">
+        <!-- Category Filter Tabs -->
+        <div class="filter-tabs" id="recFilterTabs" role="tablist" aria-label="Recommendation Categories">
+          <button type="button" class="filter-tab active" data-category="All">All Categories</button>
+          <button type="button" class="filter-tab" data-category="Payment History">Payment History</button>
+          <button type="button" class="filter-tab" data-category="Credit Utilization">Credit Utilization</button>
+          <button type="button" class="filter-tab" data-category="Credit Mix">Credit Mix</button>
+          <button type="button" class="filter-tab" data-category="Credit Applications">Credit Applications</button>
+          <button type="button" class="filter-tab" data-category="Outstanding Debt">Outstanding Debt</button>
+        </div>
+
+        <!-- Recommendations Grid -->
+        <div id="recommendationsGrid" class="recommendations-grid"></div>
+      </main>
+
+      <footer class="app-footer">
+        <span>&copy; 2026 CreditBoost • Built by <strong>Ronit Gandhi</strong></span>
+        <span>SURE Financial Assignment • Simulated Demo Data</span>
+      </footer>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/recommendations.js"></script>
+</body>
+</html>

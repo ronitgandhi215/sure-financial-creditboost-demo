@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CreditBoost — Take Control of Your Credit Health</title>
+  <meta name="description" content="CreditBoost helps you understand your credit profile, track utilization & EMIs, and follow personalized steps to improve your financial health." />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar" id="landingNavbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="brand-logo">
+        <img src="assets/icons/logo.svg" alt="CreditBoost Logo" />
+        <span>Credit<em>Boost</em></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#benefits">Benefits</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="login.html" class="btn btn-outline btn-sm">Login</a>
+        <a href="register.html" class="btn btn-primary btn-sm">Get Started</a>
+      </div>
+
+      <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle navigation menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="badge badge-teal">
+              <i class="fa-solid fa-shield-halved"></i>
+              Smart Credit Health Platform • SURE Financial Assignment
+            </span>
+          </div>
+          <h1 class="hero-title">Take Control of Your Credit Health.</h1>
+          <p class="hero-subtitle">
+            Understand what drives your CIBIL-style credit profile, monitor credit card utilization and monthly EMIs in INR, and follow clear, personalized steps toward stronger financial eligibility.
+          </p>
+          <div class="hero-cta">
+            <a href="register.html" class="btn btn-primary btn-lg">
+              Get Started <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="login.html" class="btn btn-outline btn-lg">
+              <i class="fa-solid fa-right-to-bracket"></i> Login
+            </a>
+          </div>
+          <div class="hero-trust">
+            <div class="hero-trust-item">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>No hard credit inquiries</span>
+            </div>
+            <div class="hero-trust-item">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>INR &amp; Indian EMI insights</span>
+            </div>
+            <div class="hero-trust-item">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Interactive Demo Score</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <img src="assets/images/hero-illustration.svg" alt="CreditBoost financial dashboard preview showing credit score gauge and utilization" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge badge-primary">Platform Features</span>
+          <h2>Everything You Need to Master Your Credit Profile</h2>
+          <p>Built with clarity and transparency so you can spot credit bottlenecks early and build lasting repayment habits.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="card card-hover feature-card">
+            <div class="feature-icon blue">
+              <i class="fa-solid fa-gauge-high"></i>
+            </div>
+            <h3>Simulated Score Breakdown</h3>
+            <p>View an interactive 300–900 demo score gauge with clear Poor-to-Excellent categories based on your self-reported profile.</p>
+          </article>
+
+          <article class="card card-hover feature-card">
+            <div class="feature-icon teal">
+              <i class="fa-solid fa-percent"></i>
+            </div>
+            <h3>Utilization &amp; EMI Tracking</h3>
+            <p>Keep credit card utilization below the recommended 30% mark and monitor monthly EMI commitments against income.</p>
+          </article>
+
+          <article class="card card-hover feature-card">
+            <div class="feature-icon amber">
+              <i class="fa-solid fa-lightbulb"></i>
+            </div>
+            <h3>Actionable Recommendations</h3>
+            <p>Receive prioritized steps across Payment History, Credit Utilization, Credit Mix, Applications, and Outstanding Debt.</p>
+          </article>
+
+          <article class="card card-hover feature-card">
+            <div class="feature-icon teal">
+              <i class="fa-solid fa-chart-line"></i>
+            </div>
+            <h3>6-Month Trend Analytics</h3>
+            <p>Visualize monthly score progression and habit consistency with clean, responsive Chart.js visualizations.</p>
+          </article>
+
+          <article class="card card-hover feature-card">
+            <div class="feature-icon blue">
+              <i class="fa-solid fa-list-check"></i>
+            </div>
+            <h3>Financial Habit Tracker</h3>
+            <p>Check off monthly milestones like timely EMI payments and zero new inquiries to stay accountable every cycle.</p>
+          </article>
+
+          <article class="card card-hover feature-card">
+            <div class="feature-icon amber">
+              <i class="fa-solid fa-lock"></i>
+            </div>
+            <h3>Privacy-First Architecture</h3>
+            <p>Runs locally in your browser with zero external bureau pulls, structured cleanly for future Firebase authentication.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="section section-white" id="how-it-works">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge badge-teal">How It Works</span>
+          <h2>Four Simple Steps to Better Credit Clarity</h2>
+          <p>Go from scattered credit card statements and loan EMIs to one unified improvement plan in minutes.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="card step-card">
+            <div class="step-number">1</div>
+            <h3>Create Your Account</h3>
+            <p>Sign up in seconds or test the platform right away using the built-in demo user credentials on the login page.</p>
+          </div>
+
+          <div class="card step-card">
+            <div class="step-number">2</div>
+            <h3>Add Financial Details</h3>
+            <p>Enter your monthly income, credit card limits, balances, active loans, EMIs, and past repayment counts.</p>
+          </div>
+
+          <div class="card step-card">
+            <div class="step-number">3</div>
+            <h3>Review Recommendations</h3>
+            <p>Explore categorized, priority-ranked recommendations tailored to your utilization and payment history.</p>
+          </div>
+
+          <div class="card step-card">
+            <div class="step-number">4</div>
+            <h3>Track Your Progress</h3>
+            <p>Mark completed actions, log monthly financial habits, and watch your simulated credit metrics improve.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="section" id="benefits">
+      <div class="container benefits-grid">
+        <div>
+          <span class="badge badge-primary" style="margin-bottom: 12px;">Why CreditBoost</span>
+          <h2 style="font-size: 2.1rem; margin-bottom: 16px;">Designed for Indian Borrowers &amp; Young Professionals</h2>
+          <p class="text-secondary" style="margin-bottom: 26px;">
+            Whether you are preparing for a home loan, upgrading your credit card, or managing multiple EMIs, disciplined credit habits make a measurable difference.
+          </p>
+
+          <div class="benefit-list">
+            <div class="benefit-item">
+              <div class="benefit-item-icon">
+                <i class="fa-solid fa-indian-rupee-sign"></i>
+              </div>
+              <div>
+                <h4>Lower Borrowing Costs</h4>
+                <p>Stronger credit profiles help you qualify for more competitive interest rates on home, auto, and personal loans.</p>
+              </div>
+            </div>
+
+            <div class="benefit-item">
+              <div class="benefit-item-icon">
+                <i class="fa-solid fa-bolt"></i>
+              </div>
+              <div>
+                <h4>Faster Approval Readiness</h4>
+                <p>Identify high utilization or overdue flags before you submit a formal loan application to any bank or NBFC.</p>
+              </div>
+            </div>
+
+            <div class="benefit-item">
+              <div class="benefit-item-icon">
+                <i class="fa-solid fa-compass"></i>
+              </div>
+              <div>
+                <h4>Honest, Realistic Guidance</h4>
+                <p>We never promise overnight score jumps—instead, we focus on sustainable financial habits that lenders reward.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="benefits-summary-card">
+          <span class="badge badge-teal">Sample Profile Snapshot</span>
+          <h3 style="margin-top: 14px; font-size: 1.35rem;">What Healthy Credit Looks Like</h3>
+          <p class="text-secondary" style="font-size: 0.92rem; margin-top: 6px;">
+            Key benchmarks tracked inside the CreditBoost dashboard for demo analysis:
+          </p>
+
+          <div class="benefits-stat-grid">
+            <div class="benefits-stat-box">
+              <strong>&lt; 30%</strong>
+              <span>Recommended Credit Utilization</span>
+            </div>
+            <div class="benefits-stat-box">
+              <strong>100%</strong>
+              <span>Target On-Time EMI Record</span>
+            </div>
+            <div class="benefits-stat-box">
+              <strong>750+</strong>
+              <span>Very Good Demo Score Zone</span>
+            </div>
+            <div class="benefits-stat-box">
+              <strong>5 Areas</strong>
+              <span>Categorized Action Plan</span>
+            </div>
+          </div>
+
+          <div style="margin-top: 24px;">
+            <a href="login.html" class="btn btn-primary" style="width: 100%;">
+              Explore Interactive Demo Dashboard <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section section-white" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge badge-primary">FAQ</span>
+          <h2>Frequently Asked Questions</h2>
+          <p>Clear answers about how CreditBoost works and what this demonstration platform includes.</p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question" type="button">
+              <span>Does CreditBoost pull my official CIBIL or bureau credit report?</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                No. CreditBoost is a frontend demonstration platform built for the SURE Financial assignment. It displays a clearly labelled simulated demo credit score calculated from your self-reported financial profile stored in your browser's localStorage.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button">
+              <span>Why should I keep credit card utilization below 30%?</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Credit utilization measures how much of your total revolving credit limit you are currently using. Keeping it below 30% demonstrates to lenders that you are not overly reliant on credit to manage monthly expenses.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button">
+              <span>Does CreditBoost guarantee a specific credit score increase?</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                No. No legitimate platform can guarantee a fixed point increase. CreditBoost provides educational, actionable recommendations and habit tracking to help you build practices that support healthier creditworthiness over time.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button">
+              <span>Is my demo data saved if I refresh the browser?</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Yes! Your profile updates, financial details, completed recommendations, and habit checkboxes are persisted in localStorage, and the codebase is modularly structured for seamless Firebase integration in Phase 2.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2>Ready to Check Your Credit Health?</h2>
+            <p>Create a free demo account or sign in with our pre-loaded Indian borrower profile to explore every dashboard feature.</p>
+          </div>
+          <a href="register.html" class="btn btn-light btn-lg">
+            Get Started Free <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <img src="assets/icons/logo.svg" alt="CreditBoost Logo" />
+            <span>Credit<em>Boost</em></span>
+          </a>
+          <p>A modern credit health &amp; financial habit tracking frontend built for the SURE Financial Full Stack Developer Internship assignment.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <ul>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#benefits">Benefits</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Account</h4>
+          <ul>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="register.html">Create Account</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="recommendations.html">Recommendations</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><i class="fa-regular fa-envelope"></i> support@creditboost.demo</li>
+            <li><i class="fa-solid fa-phone"></i> +91 80 4567 8900</li>
+            <li><i class="fa-solid fa-location-dot"></i> Bengaluru, India</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 CreditBoost • Built by <strong>Ronit Gandhi</strong> for SURE Financial Technical Assessment.</span>
+        <span>Disclaimer: Uses simulated demo credit scores for frontend demonstration only.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
