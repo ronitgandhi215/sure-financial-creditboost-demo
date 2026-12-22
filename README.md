@@ -54,7 +54,7 @@ Use the following pre-seeded demo account on the Login page (or click **Auto-Fil
 
 1. Clone or download this repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/sure-financial-creditboost-demo.git
+   git clone https://github.com/ronitgandhi215/sure-financial-creditboost-demo.git
    cd sure-financial-creditboost-demo
    ```
 2. Start any static HTTP server in the project root:
@@ -67,8 +67,8 @@ Use the following pre-seeded demo account on the Login page (or click **Auto-Fil
 
 ## Links
 
-- **GitHub Repository:** `https://github.com/YOUR_USERNAME/sure-financial-creditboost-demo`
-- **Live Demo (GitHub Pages):** `https://YOUR_USERNAME.github.io/sure-financial-creditboost-demo/`
+- **GitHub Repository:** https://github.com/ronitgandhi215/sure-financial-creditboost-demo
+- **Live Demo (GitHub Pages):** https://ronitgandhi215.github.io/sure-financial-creditboost-demo/
 
 ---
 
